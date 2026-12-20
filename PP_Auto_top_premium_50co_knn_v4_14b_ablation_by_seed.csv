@@ -1,0 +1,121 @@
+Seed,Variant,MSE
+1,FAHW+ (full),0.00125464127477405
+1,Without the chain-ladder component,0.00277416945517235
+1,Unbounded bias reward 1/(b + eps),0.00132318941917354
+1,No temperature (tau = 1),0.00163739902728956
+1,No lag segments,0.0013093717654147
+1,No local kNN weights,0.00107596802168978
+1,No entropy shrinkage,0.00117943218525606
+1,"Thesis shrinkage bounds [0.70, 0.95]",0.00125464127477405
+1,Equal criterion coefficients (1/3 each),0.00129875221970532
+1,One-step instead of multi-step validation,0.00129984582242974
+1,FAHW + chain-ladder only (no other changes),0.00166432128595604
+1,Size-weighted validation scores (diagnostic),0.00132234538748963
+2,FAHW+ (full),0.00138630963284782
+2,Without the chain-ladder component,0.00304251365650508
+2,Unbounded bias reward 1/(b + eps),0.00174903195589917
+2,No temperature (tau = 1),0.00165682188124413
+2,No lag segments,0.00124300288359539
+2,No local kNN weights,0.00134351855496571
+2,No entropy shrinkage,0.00131328860646076
+2,"Thesis shrinkage bounds [0.70, 0.95]",0.00126435569582459
+2,Equal criterion coefficients (1/3 each),0.00135330128609573
+2,One-step instead of multi-step validation,0.00137455147612999
+2,FAHW + chain-ladder only (no other changes),0.00178686986345765
+2,Size-weighted validation scores (diagnostic),0.00134402761291291
+3,FAHW+ (full),0.00119376975226555
+3,Without the chain-ladder component,0.00285439769668158
+3,Unbounded bias reward 1/(b + eps),0.00141718871084913
+3,No temperature (tau = 1),0.00144945468836355
+3,No lag segments,0.00125313318305352
+3,No local kNN weights,0.00116551436969781
+3,No entropy shrinkage,0.00108843868627931
+3,"Thesis shrinkage bounds [0.70, 0.95]",0.00113869564644209
+3,Equal criterion coefficients (1/3 each),0.00123072839334982
+3,One-step instead of multi-step validation,0.00122047019982537
+3,FAHW + chain-ladder only (no other changes),0.00159385343855998
+3,Size-weighted validation scores (diagnostic),0.00119146273981149
+4,FAHW+ (full),0.00128240930212664
+4,Without the chain-ladder component,0.00286735639572504
+4,Unbounded bias reward 1/(b + eps),0.00136241688546689
+4,No temperature (tau = 1),0.00154911691371045
+4,No lag segments,0.0016214650705427
+4,No local kNN weights,0.00120491560526852
+4,No entropy shrinkage,0.00118006479099557
+4,"Thesis shrinkage bounds [0.70, 0.95]",0.00124068095779659
+4,Equal criterion coefficients (1/3 each),0.00129413993626788
+4,One-step instead of multi-step validation,0.00123725801593763
+4,FAHW + chain-ladder only (no other changes),0.001625350241314
+4,Size-weighted validation scores (diagnostic),0.00128691268314272
+5,FAHW+ (full),0.00129343897818361
+5,Without the chain-ladder component,0.00318392536037298
+5,Unbounded bias reward 1/(b + eps),0.00141329101509871
+5,No temperature (tau = 1),0.00160095779338074
+5,No lag segments,0.00141361993367899
+5,No local kNN weights,0.00113671726922953
+5,No entropy shrinkage,0.00112528489000987
+5,"Thesis shrinkage bounds [0.70, 0.95]",0.00118818848379016
+5,Equal criterion coefficients (1/3 each),0.00132145015570506
+5,One-step instead of multi-step validation,0.00122106404593612
+5,FAHW + chain-ladder only (no other changes),0.00163054570669965
+5,Size-weighted validation scores (diagnostic),0.0012993832395882
+6,FAHW+ (full),0.00122825415239281
+6,Without the chain-ladder component,0.00326108578016776
+6,Unbounded bias reward 1/(b + eps),0.00123471280299906
+6,No temperature (tau = 1),0.00149549493627467
+6,No lag segments,0.00125900781199021
+6,No local kNN weights,0.00116721396733175
+6,No entropy shrinkage,0.00109457539606391
+6,"Thesis shrinkage bounds [0.70, 0.95]",0.00116576983977303
+6,Equal criterion coefficients (1/3 each),0.0012788905366689
+6,One-step instead of multi-step validation,0.00114894314804573
+6,FAHW + chain-ladder only (no other changes),0.00138261180533288
+6,Size-weighted validation scores (diagnostic),0.0012461236244943
+7,FAHW+ (full),0.00170336739916486
+7,Without the chain-ladder component,0.0051642895258525
+7,Unbounded bias reward 1/(b + eps),0.00210987942599416
+7,No temperature (tau = 1),0.00259931054762583
+7,No lag segments,0.00189092968287644
+7,No local kNN weights,0.00151008577811679
+7,No entropy shrinkage,0.00134286797482668
+7,"Thesis shrinkage bounds [0.70, 0.95]",0.00142110620050253
+7,Equal criterion coefficients (1/3 each),0.00179705899396651
+7,One-step instead of multi-step validation,0.00283982460830582
+7,FAHW + chain-ladder only (no other changes),0.00297736965121702
+7,Size-weighted validation scores (diagnostic),0.0018737613674714
+8,FAHW+ (full),0.00206803755505333
+8,Without the chain-ladder component,0.00424114221695567
+8,Unbounded bias reward 1/(b + eps),0.00259366366780335
+8,No temperature (tau = 1),0.00258257365080985
+8,No lag segments,0.00174202606897457
+8,No local kNN weights,0.00195315802525585
+8,No entropy shrinkage,0.00186914331729357
+8,"Thesis shrinkage bounds [0.70, 0.95]",0.00184093384962216
+8,Equal criterion coefficients (1/3 each),0.00211904782539685
+8,One-step instead of multi-step validation,0.00178888981295625
+8,FAHW + chain-ladder only (no other changes),0.00251046679685846
+8,Size-weighted validation scores (diagnostic),0.00205118844330017
+9,FAHW+ (full),0.00188353846391682
+9,Without the chain-ladder component,0.00555579813353294
+9,Unbounded bias reward 1/(b + eps),0.00219419001937834
+9,No temperature (tau = 1),0.00288267732106622
+9,No lag segments,0.00184727235795872
+9,No local kNN weights,0.00162704414401048
+9,No entropy shrinkage,0.00113245562839225
+9,"Thesis shrinkage bounds [0.70, 0.95]",0.00155394857047335
+9,Equal criterion coefficients (1/3 each),0.00176058138818468
+9,One-step instead of multi-step validation,0.00198768463638371
+9,FAHW + chain-ladder only (no other changes),0.00268457033134702
+9,Size-weighted validation scores (diagnostic),0.00189830685892564
+10,FAHW+ (full),0.0014296322120562
+10,Without the chain-ladder component,0.00421247752834676
+10,Unbounded bias reward 1/(b + eps),0.00156413058111991
+10,No temperature (tau = 1),0.00191494108028321
+10,No lag segments,0.00136901286785703
+10,No local kNN weights,0.00118984979257944
+10,No entropy shrinkage,0.00135600787099668
+10,"Thesis shrinkage bounds [0.70, 0.95]",0.0014296322120562
+10,Equal criterion coefficients (1/3 each),0.00136475964169507
+10,One-step instead of multi-step validation,0.00167725283290866
+10,FAHW + chain-ladder only (no other changes),0.00196163352531362
+10,Size-weighted validation scores (diagnostic),0.00135191805258269

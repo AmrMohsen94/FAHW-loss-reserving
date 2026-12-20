@@ -1,0 +1,5 @@
+Method,Calibration_Scores,Quantile_Lower,Quantile_Upper
+Conformal_FAHW_plus,100,-1.05896596626437,0.323331299735007
+Conformal_Chain_Ladder,100,-0.891642497800626,0.399233787755232
+Conformal_FAHW_plus_MackScaled,100,-6.23362867137224,6.42981785633237
+Conformal_Chain_Ladder_MackScaled,100,-5.13502823116575,4.03440169146264
