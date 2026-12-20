@@ -1,5 +1,4 @@
 # FAHW-loss-reserving
-# FAHW-loss-reserving
 
 Code and results for the paper:
 
